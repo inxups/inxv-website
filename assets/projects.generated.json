@@ -1,21 +1,5 @@
 [
   {
-    "title": "dy-live-helper",
-    "description": "",
-    "url": "https://github.com/inxups/dy-live-helper",
-    "stars": 0,
-    "forks": 0,
-    "isFork": false,
-    "defaultBranch": "main",
-    "readme": {
-      "content": "# 抖音直播助手\n\n一个轻量级 Manifest V3 Chrome 浏览器插件。\n\n## 功能特性\n\n- **移除商品展示** 屏蔽悬浮按钮与弹出商品卡片（小黄车）展示。\n- **弹幕与礼物设置记忆**：自动记录你在直播间中调整的开关与滑块选项，保存在 `chrome.storage.sync` 中，并在刷新页面或切换直播间时自动静默恢复。\n  - **弹幕设置**：`弹幕开关`（含快捷键 `B`）、`不透明度`、`显示区域`、`字体大小`、`移动速度`、`送礼信息`、`福袋口令`\n  - **礼物设置**：`屏蔽礼物特效`、`礼物声音`、`快捷键送礼`\n- **域名支持**：适配 `https://www.douyin.com/*`与 `https://live.douyin.com/*`。\n- **安全无刷新切换**：所有隐藏与探测均不破坏页面 React DOM，在弹窗中切换开关或清除记忆后可立即生效。\n\n## 安装方法（加载已解压的扩展程序）\n\n1. 打开 Chrome 浏览器，在地址栏输入 `chrome://extensions/` 并回车。\n2. 打开右上角的 **开发者模式** 开关。\n3. 点击左上角的 **加载已解压的扩展程序**。\n4. 选择本项目文件夹 `dy-live-helper` 即可完成安装。",
-      "path": "README.md",
-      "url": "https://github.com/inxups/dy-live-helper/blob/main/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/inxups/dy-live-helper/main/README.md"
-    },
-    "release": null
-  },
-  {
     "title": "inxv-website",
     "description": "inxv 的个人终端网站",
     "url": "https://github.com/inxups/inxv-website",
@@ -28,6 +12,22 @@
       "path": "README.md",
       "url": "https://github.com/inxups/inxv-website/blob/main/README.md",
       "downloadUrl": "https://raw.githubusercontent.com/inxups/inxv-website/main/README.md"
+    },
+    "release": null
+  },
+  {
+    "title": "dy-live-helper",
+    "description": "",
+    "url": "https://github.com/inxups/dy-live-helper",
+    "stars": 0,
+    "forks": 0,
+    "isFork": false,
+    "defaultBranch": "main",
+    "readme": {
+      "content": "# 抖音直播助手\n\n一个轻量级 Manifest V3 Chrome 浏览器插件。\n\n## 功能特性\n\n- **移除商品展示** 屏蔽悬浮按钮与弹出商品卡片（小黄车）展示。\n- **弹幕与礼物设置记忆**：自动记录你在直播间中调整的开关与滑块选项，保存在 `chrome.storage.sync` 中，并在刷新页面或切换直播间时自动静默恢复。\n  - **弹幕设置**：`弹幕开关`（含快捷键 `B`）、`不透明度`、`显示区域`、`字体大小`、`移动速度`、`送礼信息`、`福袋口令`\n  - **礼物设置**：`屏蔽礼物特效`、`礼物声音`、`快捷键送礼`\n- **域名支持**：适配 `https://www.douyin.com/*`与 `https://live.douyin.com/*`。\n- **安全无刷新切换**：所有隐藏与探测均不破坏页面 React DOM，在弹窗中切换开关或清除记忆后可立即生效。\n\n## 安装方法（加载已解压的扩展程序）\n\n1. 打开 Chrome 浏览器，在地址栏输入 `chrome://extensions/` 并回车。\n2. 打开右上角的 **开发者模式** 开关。\n3. 点击左上角的 **加载已解压的扩展程序**。\n4. 选择本项目文件夹 `dy-live-helper` 即可完成安装。",
+      "path": "README.md",
+      "url": "https://github.com/inxups/dy-live-helper/blob/main/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/inxups/dy-live-helper/main/README.md"
     },
     "release": null
   },
