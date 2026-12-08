@@ -1,5 +1,32 @@
 [
   {
+    "title": "machines-are-too-easy",
+    "description": "",
+    "url": "https://github.com/inxups/machines-are-too-easy",
+    "stars": 0,
+    "forks": 0,
+    "isFork": false,
+    "defaultBranch": "main",
+    "readme": {
+      "content": "# Fish Example Mod\n\n## Setup\n\nFor setup instructions please see the [fish documentation page](https://minecraftistooeasy.github.io/pages/docs-navigation.html) that relates to the IDE that you are using.\n\n项目内的方块、物品、事件、能源和多方块接入方式见 [MITE、FML 和 RIC 开发手册](docs/mite-ric.md)。\n\n## License\n\nThis project is licensed under the [MIT License](LICENSE).\n\nSome content refers to Fabric Example Mod\n",
+      "path": "README.md",
+      "url": "https://github.com/inxups/machines-are-too-easy/blob/main/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/inxups/machines-are-too-easy/main/README.md"
+    },
+    "release": null
+  },
+  {
+    "title": "RustedIronCore",
+    "description": "A api mod for MITE",
+    "url": "https://github.com/inxups/RustedIronCore",
+    "stars": 0,
+    "forks": 0,
+    "isFork": true,
+    "defaultBranch": "master",
+    "readme": null,
+    "release": null
+  },
+  {
     "title": "inxv-website",
     "description": "inxv 的个人终端网站",
     "url": "https://github.com/inxups/inxv-website",
