@@ -1,5 +1,16 @@
 [
   {
+    "title": "InxvsCore",
+    "description": "",
+    "url": "https://github.com/inxups/InxvsCore",
+    "stars": 0,
+    "forks": 0,
+    "isFork": false,
+    "defaultBranch": "main",
+    "readme": null,
+    "release": null
+  },
+  {
     "title": "inxv-website",
     "description": "inxv 的个人终端网站",
     "url": "https://github.com/inxups/inxv-website",
